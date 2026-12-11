@@ -24,4 +24,5 @@ Earlier: planning and data analysis for energy and telecom projects at NEC. M.En
 **日本語**：BLE・NFCで機器とつながるAndroid（Kotlin）アプリを開発しています。
 EV充電器・太陽光・蓄電池などエネルギー機器の設定・保守アプリが専門です。
 
+Open to part-time contract work and fixed-scope BLE PoCs.
 [LinkedIn](https://www.linkedin.com/in/kei-inoue-610107128/)
