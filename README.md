@@ -14,6 +14,11 @@ with a focus on **EV chargers, solar inverters and home batteries**.
 - **[ble-field-setup-demo](https://github.com/inouekei/ble-field-setup-demo)** — Android app + ESP32 firmware
   for commissioning an EV charger / home battery over BLE (live telemetry, settings with read-back, Wi-Fi provisioning, reconnection)
 
+### Writing
+
+- **[10 Android BLE pitfalls I hit building a device setup app (and the fixes)](https://dev.to/inouekei/10-android-ble-pitfalls-i-hit-building-a-device-setup-app-and-the-fixes-36f5)** — dev.to
+  GATT operation queue, status 133, lost notifications, scan throttling, Android 12+/13 API changes, with the code from ble-field-setup-demo
+
 ### Background
 
 Android engineer at a software development company (2025–). Freelance web and Google Apps Script developer since 2022.
